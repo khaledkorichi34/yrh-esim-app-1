@@ -16,6 +16,7 @@ Everything lives on branch `youtube-assets` of `khaledkorichi34/yrh-esim-app-1`.
 | Gemini TTS -> repo | 10111683 | `scenarios_run` with data {text, voice, path} (responsive) |
 | Gemini Lyria music -> repo | 10111688 | `scenarios_run` with data {prompt, path} |
 | Instagram Reel (YRH eSIM) | 10112718 | `scenarios_run` with data {video_url, caption} |
+| Facebook Reel (YRH eSIM page) | 10254814 | `scenarios_run` with data {video_url, caption} |
 | YouTube upload (@yrhesim) | 10111677 | `scenarios_run` with data {video_url, title, description, tags, publish_at} |
 
 Long Gemini/Fable runs may return only an executionId: read the result with `executions_get-detail`
@@ -49,6 +50,9 @@ Work in a clone of the branch: `git clone --depth 1 -b youtube-assets https://gi
    hook line, the 3 destinations with plan size and price, benefits line, "yrh.ai (link in bio)" + the app on Google Play,
    the price-check date line, then 5-8 hashtags. No URLs (not clickable on Instagram). Instagram gets ONLY these YouTube videos.
    It can take a few minutes; if the call times out, check `executions_list` for scenario 10112718 instead of posting twice.
+9c. Facebook: post the same video with scenario 10254814 {video_url (same raw URL), caption (same as Instagram, but include https://yrh.ai)}.
+   The run takes over 2 minutes; if the call times out, check `executions_list` for 10254814 instead of posting twice.
+   If it fails with InvalidAccessTokenError, do not retry: the Facebook connection in Make must be reauthorized; still finish step 10.
 10. `python3 prepare.py done <JOB> <videoId>`, commit state.json and push.
 11. Report in Arabic to Khaled (SendUserMessage): country, destinations, title, the scheduled time, link `https://youtu.be/<videoId>`, and whether the Instagram Reel was posted.
 
