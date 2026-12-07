@@ -1,0 +1,151 @@
+{
+  "entries": [
+    {
+      "date": "2026-11-04",
+      "listing_id": 4609391135,
+      "title": "Learn with Lulu preschool math workbook",
+      "price": 2.99,
+      "keyword": "preschool worksheets",
+      "competitor_count": null,
+      "best_competitor_views": null,
+      "status": "live",
+      "notes": "2026-12-07: 3 views, 0 fav (33 days old)"
+    },
+    {
+      "date": "2026-11-04",
+      "listing_id": 4609411403,
+      "title": "Dolch Pre-Primer Sight Words Workbook",
+      "price": 6.99,
+      "keyword": "sight words worksheets",
+      "competitor_count": 4571,
+      "best_competitor_views": 20131,
+      "status": "live",
+      "notes": "2026-12-07: 5 views, 0 fav (33 days old)"
+    },
+    {
+      "date": "2026-11-04",
+      "listing_id": 4609411429,
+      "title": "Build a Snowman craft",
+      "price": 2.99,
+      "keyword": "build a snowman craft",
+      "competitor_count": 1165,
+      "best_competitor_views": 4933,
+      "status": "live",
+      "notes": "2026-12-07: 7 views, 0 fav (33 days old)"
+    },
+    {
+      "date": "2026-12-07",
+      "listing_id": 4634302316,
+      "title": "Dolch Primer Sight Words Worksheets, Kindergarten Sight Word Workbook, 52 Words Trace Write Find, Flash Cards, Printable PDF",
+      "price": 4.49,
+      "keyword": "dolch primer sight words",
+      "competitor_count": 655,
+      "best_competitor_views": 8244,
+      "status": "live",
+      "notes": "71 pages Letter+A4; sibling of pre-primer 4609411403; built without Fable (Khaled 2026-12-07: drop Fable)"
+    },
+    {
+      "date": "2026-12-07",
+      "listing_id": 4634298613,
+      "title": "Valentine Cut and Paste Craft for Kids, 6 Build a Heart Animal Crafts, Preschool Valentines Day Activity, Kindergarten Printable",
+      "price": 3.49,
+      "keyword": "valentine cut and paste craft",
+      "competitor_count": 371,
+      "best_competitor_views": 5854,
+      "status": "live",
+      "notes": "16 pages Letter+A4, 6 crafts color + B&W; sibling of snowman craft 4609411429"
+    }
+  ],
+  "cycles": [
+    {
+      "date": "2026-12-07",
+      "sales_last_7_days": 0,
+      "winners": [],
+      "rewrites_due": [],
+      "research": [
+        {
+          "keyword": "dolch primer sight words",
+          "results": 655,
+          "best_views": [
+            8244,
+            611,
+            606,
+            497
+          ],
+          "prices": "$1.69-8.60, typical $2.99-5.99",
+          "qualifies": true
+        },
+        {
+          "keyword": "valentine cut and paste craft",
+          "results": 371,
+          "best_views": [
+            5854,
+            1495,
+            989
+          ],
+          "prices": "$1.25-4.50",
+          "qualifies": true
+        },
+        {
+          "keyword": "winter preschool worksheets",
+          "results": 6888,
+          "best_views": [
+            4357,
+            533,
+            489
+          ],
+          "prices": "$2-8 (top is $18 bundle)",
+          "qualifies": true
+        },
+        {
+          "keyword": "100th day of school activities",
+          "results": 1031,
+          "best_views": [
+            1550,
+            435,
+            408
+          ],
+          "prices": "$3.49-7.99",
+          "qualifies": false
+        },
+        {
+          "keyword": "valentine math worksheets",
+          "results": 689,
+          "best_views": [
+            795,
+            401,
+            271
+          ],
+          "prices": "$1.50-9.99",
+          "qualifies": false
+        },
+        {
+          "keyword": "cvc words worksheets",
+          "results": 3757,
+          "best_views": [
+            1802,
+            1049
+          ],
+          "prices": "$2-9.99",
+          "qualifies": false
+        },
+        {
+          "keyword": "build a penguin craft",
+          "results": 173,
+          "best_views": [
+            2940,
+            353,
+            321
+          ],
+          "prices": "$1.20-5.99",
+          "qualifies": false
+        }
+      ],
+      "products_built": [
+        4634302316,
+        4634298613
+      ],
+      "notes": "Fable key expired (401). Khaled said 2026-12-07: work alone, drop Fable. Claude decided and built both products. Media hosted on etsy-media branch of khaledkorichi34/yrh-esim-app-1 (khaled-website not authorized for this task)."
+    }
+  ]
+}
